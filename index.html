@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Co van Kessel – Tha Phra Chan meeting point</title>
+<meta name="claude:search" content="A mobile meeting-point guide for Co van Kessel Bangkok Tours guests whose tour starts at Tha Phra Chan, not River City. It offers one-tap navigation to the exact pin, copyable taxi addresses in English and Thai, a location check that warns when you are at the wrong place, and a WhatsApp help button. Cream and yellow look, English and Thai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f5f3e2;--card:#fffdf4;--fg:#1c1b16;--mut:#625f50;--ac:#e8ce00;--acfg:#1c1b16;--warn:#b3321f;--ok:#1e8e4e;--bd:#e4e0c4;--sh:0 6px 20px rgba(60,50,0,.08)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#14130e;--card:#1f1e16;--fg:#f4f2e4;--mut:#aca88f;--bd:#34321f;--warn:#ff8a78;--ok:#4cc982;--sh:none}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#14130e;--card:#1f1e16;--fg:#f4f2e4;--mut:#aca88f;--bd:#34321f;--warn:#ff8a78;--ok:#4cc982;--sh:none}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Prompt","Noto Sans Thai",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+main{max-width:520px;margin:0 auto;padding:14px 14px 36px}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.logo{display:flex;align-items:center;gap:10px}
+.dot{width:56px;height:40px;border-radius:12px;background:var(--ac);color:var(--acfg);display:grid;place-items:center;font-weight:700;font-size:15px}
+.bn{font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;line-height:1.1}
+.bn small{display:block;font-weight:500;font-size:11px;letter-spacing:.1em;color:var(--mut);margin-top:2px}
+.dot img{width:40px;height:auto;display:block}
+.lang{display:flex;background:var(--card);border:1px solid var(--bd);border-radius:999px;padding:3px}
+.lang button{border:0;background:transparent;color:var(--fg);padding:5px 9px;font-size:12.5px;border-radius:999px;cursor:pointer;font-family:inherit}
+.lang button.on{background:var(--ac);color:var(--acfg);font-weight:600}
+.hero{background:var(--ac);color:var(--acfg);border-radius:26px;padding:22px 20px 20px;margin-bottom:14px;box-shadow:var(--sh)}
+.eyebrow{display:inline-flex;align-items:center;gap:6px;background:var(--acfg);color:var(--ac);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.hero h1{margin:12px 0 8px;font-size:30px;line-height:1.15;font-weight:700}
+.hero p{margin:0 0 14px;font-size:15px;opacity:.9}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600}
+.chip.yes{background:#fff;color:#14602f}.chip.no{background:#b3321f;color:#fff}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:22px;padding:16px;margin-bottom:14px;box-shadow:var(--sh)}
+.hd{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.ic{width:34px;height:34px;border-radius:50%;background:var(--ac);color:var(--acfg);display:grid;place-items:center;flex:none}
+.hd h2{margin:0;font-size:17px;font-weight:600;line-height:1.25}
+.mut{color:var(--mut);font-size:13.5px;margin:6px 0 0}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:15px;border:0;border-radius:16px;background:var(--ac);color:var(--acfg);font-size:17px;font-weight:700;text-align:center;text-decoration:none;cursor:pointer;margin-top:10px;font-family:inherit;box-shadow:0 4px 0 rgba(0,0,0,.2);transition:transform .08s,box-shadow .08s}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.2)}
+.btn.sec{background:transparent;color:var(--fg);border:1.5px solid var(--bd);box-shadow:none;font-size:15px;font-weight:600}
+.btn.wa{background:#25a244;color:#fff}
+.addrrow{display:flex;gap:8px;align-items:stretch;margin-top:8px}
+.addr{flex:1;background:var(--bg);border:1px dashed var(--bd);border-radius:12px;padding:10px 12px;font-size:14px;white-space:pre-line}
+.lbl{font-size:12px;font-weight:600;color:var(--mut);margin-top:10px;text-transform:uppercase;letter-spacing:.05em}
+.cp{border:0;background:var(--fg);color:var(--bg);border-radius:12px;padding:0 14px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit}
+#res{margin-top:12px;padding:14px;border-radius:16px;font-size:15px;display:none}
+#res.far{display:block;background:rgba(179,50,31,.1);border:2px solid var(--warn)}
+#res.near{display:block;background:rgba(232,206,0,.25);border:2px solid var(--ac)}
+#res.here{display:block;background:rgba(30,142,74,.12);border:2px solid var(--ok)}
+#res b{display:block;font-size:17px;margin-bottom:2px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.col{border-radius:16px;padding:12px;font-size:13px;background:var(--bg);border-top:5px solid var(--bd)}
+.col.tpc{border-top-color:var(--ok)}.col.rc{border-top-color:var(--warn)}
+.col .lab{font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
+.col ul{margin:0;padding-left:16px}.col li{margin:2px 0}
+iframe,video{width:100%;border:0;border-radius:14px;margin-top:6px}
+.foot{text-align:center;color:var(--mut);font-size:13px;margin-top:6px}
+.foot a{color:var(--fg);font-weight:600}
+.hide{display:none!important}
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <div class="logo"><span class="dot"><img alt="Co van Kessel" src="data:image/png;base64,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"></span><span class="bn">Co van Kessel<small>Bangkok Tours</small></span></div>
+    <div class="lang"><button data-l="en" class="on">EN</button><button data-l="nl">NL</button><button data-l="de">DE</button><button data-l="fr">FR</button><button data-l="th">ไทย</button></div>
+  </div>
+
+  <section class="hero">
+    <span class="eyebrow"><svg class="i" viewBox="0 0 24 24" style="width:14px;height:14px"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-k="eyebrow"></span></span>
+    <h1 data-k="title"></h1>
+    <p data-k="sub"></p>
+    <div class="chips">
+      <span class="chip yes"><svg class="i" viewBox="0 0 24 24" style="width:16px;height:16px"><path d="M5 12l5 5 9-10"/></svg><span data-k="chipYes"></span></span>
+      <span class="chip no"><svg class="i" viewBox="0 0 24 24" style="width:16px;height:16px"><path d="M6 6l12 12M18 6L6 18"/></svg><span data-k="chipNo"></span></span>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="hd"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><h2 data-k="navH"></h2></div>
+    <a class="btn" id="navBtn" target="_blank" rel="noopener"><span data-k="navBtn"></span><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <p class="mut" data-k="navNote"></p>
+  </section>
+
+  <section class="card">
+    <div class="hd"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M4 15l1.5-5a2 2 0 0 1 1.9-1.4h9.2a2 2 0 0 1 1.9 1.4L20 15v4h-2v-1.5H6V19H4z"/><circle cx="7.5" cy="14" r="1"/><circle cx="16.5" cy="14" r="1"/></svg></span><h2 data-k="taxiH"></h2></div>
+    <p class="mut" style="margin-top:0" data-k="taxiNote"></p>
+    <div class="lbl" data-k="lblEn"></div>
+    <div class="addrrow"><div class="addr" id="addrEn"></div><button class="cp" data-copy="addrEn" data-k="copy"></button></div>
+    <div class="lbl" data-k="lblTh"></div>
+    <div class="addrrow"><div class="addr" id="addrTh"></div><button class="cp" data-copy="addrTh" data-k="copy"></button></div>
+  </section>
+
+  <section class="card">
+    <div class="hd"><span class="ic"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></span><h2 data-k="chkH"></h2></div>
+    <button class="btn sec" id="chk" data-k="chkBtn" style="margin-top:4px"></button>
+    <div id="res"></div>
+    <a class="btn wa hide" id="wa" target="_blank" rel="noopener" data-k="waBtn"></a>
+  </section>
+
+  <section class="card">
+    <div class="hd"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M12 3v18M5 6h11l3 3-3 3H5zM19 14H8l-3 3 3 3h11z"/></svg></span><h2 data-k="whichH"></h2></div>
+    <p class="mut" style="margin-top:0" data-k="whichNote"></p>
+    <div class="cols">
+      <div class="col tpc"><div class="lab" data-k="tpcLab"></div><ul><li>CO ORIGINAL (3 h)</li><li>CO ORIGINAL EXTENDED (4.5 h)</li><li>CO TRAVERSE (4 h)</li></ul></div>
+      <div class="col rc"><div class="lab" data-k="rcLab"></div><ul><li>CO CLASSICAL</li><li>CO COMBO</li><li>CO ALL DAY</li><li>CO BY NIGHT</li><li>CO CANALING, CO WALKING, CO BY TUK-TUK, CO ROCKET BOATING</li></ul></div>
+    </div>
+  </section>
+
+  <section class="card hide" id="vidCard"><div class="hd"><h2 data-k="vidH"></h2></div><video id="vid" controls playsinline preload="metadata"></video></section>
+  <section class="card hide" id="mapCard"><div class="hd"><h2 data-k="mapH"></h2></div><iframe id="mymap" height="320" loading="lazy" title="Route map"></iframe></section>
+
+  <p class="foot hide" id="help"><span data-k="helpTxt"></span> <a id="waAlways" target="_blank" rel="noopener">WhatsApp</a></p>
+</main>
+
+<script>
+(function(){
+/* ===== CONFIG: edit these ===== */
+var DEST={lat:13.7564486,lng:100.4889736};          // Co van Kessel (Tha Phra Chan) pin
+var RIVER_CITY={lat:13.7305904,lng:100.5136389};    // Co van Kessel (River City) pin
+var WHATSAPP="66891152537";                         // international digits
+var VIDEO_URL="";                                   // direct .mp4 link of the route video
+var MYMAP_EMBED="";                                 // Google My Maps embed URL
+var FAR_M=300, HERE_M=60;
+/* ================================ */
+var T={
+ en:{eyebrow:"Tha Phra Chan meeting point",title:"Your tour starts at Tha Phra Chan",sub:"Searching “Co van Kessel” in a map app can lead you to River City. Please use the button below.",
+  chipYes:"Tha Phra Chan",chipNo:"Not River City",
+  navH:"Go to the meeting point",navBtn:"Navigate to Tha Phra Chan",navNote:"Opens Google Maps at the exact meeting point, so you don’t need to search by name.",
+  taxiH:"Taking a taxi or Grab?",taxiNote:"Choose this destination in the app, or show it to your driver. Check that the pin is not River City before you confirm.",
+  lblEn:"Address (English)",lblTh:"Address (Thai, for the driver)",copy:"Copy",copied:"Copied ✓",
+  chkH:"Not sure you’re in the right place?",chkBtn:"Check my location",
+  far:"You are far from the meeting point",farD:"You are about {d} from Tha Phra Chan. If you are at River City, you are at the wrong place. Please navigate now and message us.",
+  near:"You are close",nearD:"About {d} to the Tha Phra Chan meeting point. Our office is inside the pier terminal.",
+  here:"You have arrived",hereD:"You are at the Tha Phra Chan meeting point.",
+  rc:"You seem to be at River City",rcD:"Your tour starts at Tha Phra Chan. Tap Navigate now, and message us if you will be late.",
+  waBtn:"Message our team on WhatsApp",noGps:"Couldn’t read your location. Please allow location access in your browser settings.",
+  whichH:"Which location is your tour?",whichNote:"Check your tour name on your booking confirmation.",tpcLab:"Tha Phra Chan (this page)",rcLab:"River City (different location)",
+  vidH:"Route video",mapH:"Route map",helpTxt:"Need help?",
+  addrEn:"Co van Kessel (Tha Phra Chan)\nPhra Chan Pier, Phra Borom Maha Ratchawang\nBangkok 10200",
+  waMsg:"Hello, I am at the wrong place and need help reaching Tha Phra Chan. My location: "},
+ th:{eyebrow:"จุดนัดพบท่าพระจันทร์",title:"ทัวร์ของคุณเริ่มที่ท่าพระจันทร์",sub:"การค้นชื่อ “Co van Kessel” ในแอปแผนที่อาจพาไปริเวอร์ซิตี้ กรุณากดปุ่มด้านล่าง",
+  chipYes:"ท่าพระจันทร์",chipNo:"ไม่ใช่ริเวอร์ซิตี้",
+  navH:"ไปยังจุดนัดพบ",navBtn:"นำทางไปท่าพระจันทร์",navNote:"เปิด Google Maps ที่จุดนัดพบโดยตรง ไม่ต้องค้นหาจากชื่อ",
+  taxiH:"เรียกแท็กซี่หรือ Grab?",taxiNote:"เลือกปลายทางนี้ในแอป หรือแสดงให้คนขับดู และตรวจว่าหมุดไม่ใช่ริเวอร์ซิตี้ก่อนกดยืนยัน",
+  lblEn:"ที่อยู่ (อังกฤษ)",lblTh:"ที่อยู่ (ไทย สำหรับคนขับ)",copy:"คัดลอก",copied:"คัดลอกแล้ว ✓",
+  chkH:"ไม่แน่ใจว่ามาถูกที่หรือไม่?",chkBtn:"เช็กตำแหน่งของฉัน",
+  far:"คุณอยู่ไกลจากจุดนัดพบ",farD:"คุณอยู่ห่างจากท่าพระจันทร์ประมาณ {d} ถ้าคุณอยู่ที่ริเวอร์ซิตี้ แสดงว่ามาผิดที่ กรุณากดนำทางและแจ้งทีมงานทันที",
+  near:"ใกล้ถึงแล้ว",nearD:"อีกประมาณ {d} ถึงจุดนัดพบท่าพระจันทร์ สำนักงานอยู่ภายในอาคารท่าเรือ",
+  here:"ถึงแล้ว",hereD:"คุณอยู่ที่จุดนัดพบท่าพระจันทร์",
+  rc:"ดูเหมือนคุณอยู่ที่ริเวอร์ซิตี้",rcD:"ทัวร์ของคุณเริ่มที่ท่าพระจันทร์ กดนำทางเลย และแจ้งทีมงานหากจะมาสาย",
+  waBtn:"ส่งข้อความหาทีมงานทาง WhatsApp",noGps:"อ่านตำแหน่งไม่ได้ กรุณาอนุญาตการเข้าถึงตำแหน่งในการตั้งค่าเบราว์เซอร์",
+  whichH:"ทัวร์ของคุณเริ่มที่ไหน?",whichNote:"ดูชื่อทัวร์ในใบยืนยันการจองของคุณ",tpcLab:"ท่าพระจันทร์ (หน้านี้)",rcLab:"ริเวอร์ซิตี้ (คนละจุด)",
+  vidH:"วิดีโอเส้นทาง",mapH:"แผนที่เส้นทาง",helpTxt:"ต้องการความช่วยเหลือ?",
+  addrEn:"Co van Kessel (Tha Phra Chan)\nPhra Chan Pier, Phra Borom Maha Ratchawang\nBangkok 10200",
+  waMsg:"สวัสดีครับ/ค่ะ ฉันมาผิดที่และต้องการความช่วยเหลือในการไปท่าพระจันทร์ ตำแหน่งของฉัน: "},
+ nl:{eyebrow:"Ontmoetingspunt Tha Phra Chan",title:"Je tour start bij Tha Phra Chan",sub:"Wie in een kaartapp zoekt op “Co van Kessel” komt mogelijk bij River City uit. Gebruik daarom de knop hieronder.",
+  chipYes:"Tha Phra Chan",chipNo:"Niet River City",
+  navH:"Ga naar het ontmoetingspunt",navBtn:"Navigeer naar Tha Phra Chan",navNote:"Opent Google Maps op het exacte ontmoetingspunt, zodat je niet op naam hoeft te zoeken.",
+  taxiH:"Met een taxi of Grab?",taxiNote:"Kies deze bestemming in de app of laat hem aan je chauffeur zien. Controleer vóór het bevestigen dat de pin niet River City is.",
+  lblEn:"Adres (Engels)",lblTh:"Adres (Thais, voor de chauffeur)",copy:"Kopieer",copied:"Gekopieerd ✓",
+  chkH:"Niet zeker of je op de juiste plek bent?",chkBtn:"Controleer mijn locatie",
+  far:"Je bent ver van het ontmoetingspunt",farD:"Je bent ongeveer {d} van Tha Phra Chan. Ben je bij River City, dan ben je op de verkeerde plek. Navigeer nu en stuur ons een bericht.",
+  near:"Je bent dichtbij",nearD:"Nog ongeveer {d} tot het ontmoetingspunt Tha Phra Chan. Ons kantoor zit in het pier-terminalgebouw.",
+  here:"Je bent er",hereD:"Je bent bij het ontmoetingspunt Tha Phra Chan.",
+  rc:"Je lijkt bij River City te zijn",rcD:"Je tour start bij Tha Phra Chan. Tik nu op Navigeer en stuur ons een bericht als je te laat komt.",
+  waBtn:"Stuur ons een bericht via WhatsApp",noGps:"Je locatie kon niet worden gelezen. Sta locatietoegang toe in de instellingen van je browser.",
+  whichH:"Op welke locatie start jouw tour?",whichNote:"Controleer de naam van je tour op je boekingsbevestiging.",tpcLab:"Tha Phra Chan (deze pagina)",rcLab:"River City (andere locatie)",
+  vidH:"Routevideo",mapH:"Routekaart",helpTxt:"Hulp nodig?",
+  addrEn:"Co van Kessel (Tha Phra Chan)\nPhra Chan Pier, Phra Borom Maha Ratchawang\nBangkok 10200",
+  waMsg:"Hallo, ik ben op de verkeerde plek en heb hulp nodig om bij Tha Phra Chan te komen. Mijn locatie: "},
+ de:{eyebrow:"Treffpunkt Tha Phra Chan",title:"Deine Tour startet am Tha Phra Chan",sub:"Wer in einer Karten-App nach „Co van Kessel“ sucht, landet eventuell am River City. Bitte nutze die Schaltfläche unten.",
+  chipYes:"Tha Phra Chan",chipNo:"Nicht River City",
+  navH:"Zum Treffpunkt",navBtn:"Navigation nach Tha Phra Chan",navNote:"Öffnet Google Maps direkt am genauen Treffpunkt – du musst nicht nach dem Namen suchen.",
+  taxiH:"Mit Taxi oder Grab?",taxiNote:"Wähle dieses Ziel in der App oder zeige es deinem Fahrer. Prüfe vor der Bestätigung, dass der Pin nicht River City ist.",
+  lblEn:"Adresse (Englisch)",lblTh:"Adresse (Thai, für den Fahrer)",copy:"Kopieren",copied:"Kopiert ✓",
+  chkH:"Nicht sicher, ob du richtig bist?",chkBtn:"Meinen Standort prüfen",
+  far:"Du bist weit vom Treffpunkt entfernt",farD:"Du bist etwa {d} von Tha Phra Chan entfernt. Wenn du am River City bist, bist du am falschen Ort. Bitte starte jetzt die Navigation und schreib uns.",
+  near:"Du bist nah dran",nearD:"Noch etwa {d} bis zum Treffpunkt Tha Phra Chan. Unser Büro befindet sich im Pier-Terminalgebäude.",
+  here:"Du bist da",hereD:"Du bist am Treffpunkt Tha Phra Chan.",
+  rc:"Du scheinst am River City zu sein",rcD:"Deine Tour startet am Tha Phra Chan. Tippe jetzt auf Navigation und schreib uns, falls du dich verspätest.",
+  waBtn:"Schreib uns per WhatsApp",noGps:"Dein Standort konnte nicht gelesen werden. Bitte erlaube den Standortzugriff in den Browser-Einstellungen.",
+  whichH:"An welchem Ort startet deine Tour?",whichNote:"Prüfe den Namen deiner Tour in deiner Buchungsbestätigung.",tpcLab:"Tha Phra Chan (diese Seite)",rcLab:"River City (anderer Ort)",
+  vidH:"Routenvideo",mapH:"Routenkarte",helpTxt:"Brauchst du Hilfe?",
+  addrEn:"Co van Kessel (Tha Phra Chan)\nPhra Chan Pier, Phra Borom Maha Ratchawang\nBangkok 10200",
+  waMsg:"Hallo, ich bin am falschen Ort und brauche Hilfe, um zum Tha Phra Chan zu kommen. Mein Standort: "},
+ fr:{eyebrow:"Point de rendez-vous Tha Phra Chan",title:"Votre tour commence à Tha Phra Chan",sub:"En cherchant « Co van Kessel » dans une application de cartes, vous risquez d’arriver à River City. Utilisez le bouton ci-dessous.",
+  chipYes:"Tha Phra Chan",chipNo:"Pas River City",
+  navH:"Aller au point de rendez-vous",navBtn:"Naviguer vers Tha Phra Chan",navNote:"Ouvre Google Maps directement sur le point de rendez-vous exact, sans recherche par nom.",
+  taxiH:"En taxi ou en Grab ?",taxiNote:"Choisissez cette destination dans l’application ou montrez-la au chauffeur. Vérifiez avant de confirmer que le repère n’est pas River City.",
+  lblEn:"Adresse (anglais)",lblTh:"Adresse (thaï, pour le chauffeur)",copy:"Copier",copied:"Copié ✓",
+  chkH:"Pas sûr d’être au bon endroit ?",chkBtn:"Vérifier ma position",
+  far:"Vous êtes loin du point de rendez-vous",farD:"Vous êtes à environ {d} de Tha Phra Chan. Si vous êtes à River City, vous n’êtes pas au bon endroit. Lancez la navigation maintenant et écrivez-nous.",
+  near:"Vous êtes tout près",nearD:"Encore environ {d} jusqu’au point de rendez-vous de Tha Phra Chan. Notre bureau se trouve dans le terminal de l’embarcadère.",
+  here:"Vous êtes arrivé(e)",hereD:"Vous êtes au point de rendez-vous de Tha Phra Chan.",
+  rc:"Vous semblez être à River City",rcD:"Votre tour commence à Tha Phra Chan. Appuyez sur Naviguer maintenant et écrivez-nous si vous aurez du retard.",
+  waBtn:"Écrivez-nous sur WhatsApp",noGps:"Impossible de lire votre position. Autorisez l’accès à la localisation dans les réglages du navigateur.",
+  whichH:"Où commence votre tour ?",whichNote:"Vérifiez le nom de votre tour sur votre confirmation de réservation.",tpcLab:"Tha Phra Chan (cette page)",rcLab:"River City (autre lieu)",
+  vidH:"Vidéo de l’itinéraire",mapH:"Carte de l’itinéraire",helpTxt:"Besoin d’aide ?",
+  addrEn:"Co van Kessel (Tha Phra Chan)\nPhra Chan Pier, Phra Borom Maha Ratchawang\nBangkok 10200",
+  waMsg:"Bonjour, je ne suis pas au bon endroit et j’ai besoin d’aide pour rejoindre Tha Phra Chan. Ma position : "}
+};
+var nav=(navigator.language||"en").toLowerCase().slice(0,2);var lang=T[nav]?nav:"en";
+var $=function(i){return document.getElementById(i)};
+var last=null;
+
+function fmt(m){return m<1000?Math.round(m)+" m":(m/1000).toFixed(1)+" km"}
+function dist(a,b,c,d){var r=Math.PI/180,R=6371000,dp=(c-a)*r,dl=(d-b)*r;
+  var h=Math.sin(dp/2)*Math.sin(dp/2)+Math.cos(a*r)*Math.cos(c*r)*Math.sin(dl/2)*Math.sin(dl/2);
+  return 2*R*Math.asin(Math.sqrt(h));}
+
+function paint(){
+  var t=T[lang];
+  document.documentElement.lang=lang;
+  document.querySelectorAll("[data-k]").forEach(function(e){e.textContent=t[e.getAttribute("data-k")]||""});
+  $("addrEn").textContent=T.en.addrEn;
+  $("addrTh").textContent="Co van Kessel (ท่าพระจันทร์)\nท่าเรือท่าพระจันทร์ แขวงพระบรมมหาราชวัง เขตพระนคร\nกรุงเทพมหานคร 10200";
+  document.querySelectorAll(".lang button").forEach(function(b){b.className=b.getAttribute("data-l")===lang?"on":""});
+  if(last) show(last);
+}
+function show(d){
+  last=d;var t=T[lang],r=$("res"),k,h,body;
+  if(d.toRC!=null&&d.toRC<250&&d.toDest>FAR_M){k="far";h=t.rc;body=t.rcD}
+  else if(d.toDest>FAR_M){k="far";h=t.far;body=t.farD.replace("{d}",fmt(d.toDest))}
+  else if(d.toDest>HERE_M){k="near";h=t.near;body=t.nearD.replace("{d}",fmt(d.toDest))}
+  else{k="here";h=t.here;body=t.hereD}
+  r.className=k;r.innerHTML="<b></b><span></span>";r.firstChild.textContent=h;r.lastChild.textContent=body;
+  if(k==="far"&&WHATSAPP){var a=$("wa");a.classList.remove("hide");
+    a.href="https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(t.waMsg+"https://www.google.com/maps?q="+d.lat+","+d.lng);}
+}
+
+$("navBtn").href="https://www.google.com/maps/dir/?api=1&destination="+DEST.lat+","+DEST.lng;
+document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){lang=b.getAttribute("data-l");paint()}});
+document.querySelectorAll("[data-copy]").forEach(function(b){b.onclick=function(){
+  var txt=$(b.getAttribute("data-copy")).textContent;
+  function ok(){b.textContent=T[lang].copied;setTimeout(function(){b.textContent=T[lang].copy},1500)}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(ok,function(){})}
+}});
+$("chk").onclick=function(){
+  var r=$("res");
+  if(!navigator.geolocation){r.className="far";r.textContent=T[lang].noGps;return}
+  navigator.geolocation.getCurrentPosition(function(p){
+    var c=p.coords;
+    show({lat:c.latitude.toFixed(6),lng:c.longitude.toFixed(6),
+      toDest:dist(c.latitude,c.longitude,DEST.lat,DEST.lng),
+      toRC:RIVER_CITY?dist(c.latitude,c.longitude,RIVER_CITY.lat,RIVER_CITY.lng):null});
+  },function(){r.className="far";r.textContent=T[lang].noGps},{enableHighAccuracy:true,timeout:15000});
+};
+if(VIDEO_URL){$("vid").src=VIDEO_URL;$("vidCard").classList.remove("hide")}
+if(MYMAP_EMBED){$("mymap").src=MYMAP_EMBED;$("mapCard").classList.remove("hide")}
+if(WHATSAPP){$("waAlways").href="https://wa.me/"+WHATSAPP;$("help").classList.remove("hide")}
+paint();
+})();
+</script>
+</body>
+</html>
